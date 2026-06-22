@@ -1,0 +1,28 @@
+{
+    "name": "UNCOMMON — Discipline",
+    "short_name": "UNCOMMON",
+    "description": "Système de discipline personnelle inspiré par David Goggins. Objectifs, défis, Cookie Jar, AAR et bien plus.",
+    "start_url": ".",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#0A0A10",
+    "theme_color": "#0A0A10",
+    "lang": "fr",
+    "categories": ["productivity", "lifestyle", "health"],
+    "icons": [
+        {
+            "src": "icon.jpg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icon.jpg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [],
+    "related_applications": []
+}
